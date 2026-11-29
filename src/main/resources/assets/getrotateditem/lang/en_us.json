@@ -1,3 +1,5 @@
 {
-    "config.jade.plugin_getrotateditem.rot": "Show item rotation in item frames"
+    "config.jade.plugin_getrotateditem.rot": "Show item rotation in item frames",
+    "config.jade.plugin_getrotateditem.additional_formatting": "Show Corporea request amount",
+    "config.jade.plugin_getrotateditem.additional_formatting.whitelist": "Amount only if on these blocks"
 }

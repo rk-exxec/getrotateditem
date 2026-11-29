@@ -1,12 +1,13 @@
 package com.rk_exxec.getrotateditem.client;
 
-import fuzs.fastitemframes.world.level.block.entity.ItemFrameBlockEntity;
+import net.minecraft.world.entity.decoration.ItemFrame;
 
+import com.rk_exxec.getrotateditem.client.provider.AdditionalFormattingConfig;
 import com.rk_exxec.getrotateditem.client.provider.FastItemFrameRotationProvider;
+import com.rk_exxec.getrotateditem.client.provider.ItemFrameProvider;
 
 import fuzs.fastitemframes.world.level.block.ItemFrameBlock;
 import snownee.jade.api.IWailaClientRegistration;
-import snownee.jade.api.IWailaCommonRegistration;
 import snownee.jade.api.IWailaPlugin;
 import snownee.jade.api.WailaPlugin;
 
@@ -15,9 +16,12 @@ public class JadePlugin implements IWailaPlugin {
     
     @Override
     public void registerClient(IWailaClientRegistration r) {
-        r.registerBlockComponent(FastItemFrameRotationProvider.INSTANCE,
-                ItemFrameBlock.class);
+        AdditionalFormattingConfig.register(r);
+        r.registerBlockComponent(FastItemFrameRotationProvider.INSTANCE, ItemFrameBlock.class);
+        r.registerEntityComponent(ItemFrameProvider.INSTANCE, ItemFrame.class);
     }
+
+
 
     // @Override
     // public void register(IWailaCommonRegistration r) {
