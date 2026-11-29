@@ -11,3 +11,13 @@ Works with:
 
 
 Inspired by: MekaJadeUpgrades by DevDyna https://www.curseforge.com/minecraft/mc-mods/mekajadeupgrades
+
+## Usage
+
+![](images/use.gif)
+
+## Settings
+
+Adjust the settings via Jade Addon Config Menu
+
+![](images/settings.png)
